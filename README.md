@@ -1,3 +1,5 @@
+
+
 # SqlParse
 
 Parses and transforms SQL queries.
@@ -55,7 +57,7 @@ To run unit tests:
 
 Parsing SQL query into a <a href="https://pythonhosted.org/pyparsing/pyparsing.pyparsing.ParseResults-class.html">pyparsing</a> parse tree:
 
-    >>> ast = sqlparse.parseString('select a from b where c = 1 and d = 2 or e = "f"')
+    >>> ast = sqlparse.parse_string('select a from b where c = 1 and d = 2 or e = "f"')
     >>> print ast.asXML('query')
     <query>
       <columns>
